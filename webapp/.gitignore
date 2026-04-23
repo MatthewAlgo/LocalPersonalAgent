@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Unit test outputs
+coverage/
+coverage-final.json
+
+# Playwright outputs
+playwright-report/
+test-results/
+blob-report/
+.last-run.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

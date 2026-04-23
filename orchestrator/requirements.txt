@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+httpx
+mcp[sse]
+langchain
+langchain-openai
+langgraph
+pydantic-settings
+python-dotenv
+python-multipart
+redis
+sqlalchemy
+psycopg2-binary
+e2b-code-interpreter
